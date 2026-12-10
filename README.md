@@ -1,6 +1,6 @@
 # CDD Lab Portfolio
 
-**Rizwan Shariff S M** · USN **4NI25CS163**  
+**Puneeth S** · USN **4NI25CS157**  
 **1BCS303 — Collaborative Development and DevOps**  
 Department of Computer Science and Engineering, NIE Mysuru
 
