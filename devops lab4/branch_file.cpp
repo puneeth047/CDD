@@ -1,6 +1,6 @@
 /**
  * CDD Lab - Experiment 4: Branching and Merging
- * Author: Rizwan Shariff S M (USN: 4NI25CS163)
+ * Author: Puneeth S(USN: 4IK25CS157)
  * Description: Small C++ program committed from a feature branch to show
  * isolated development, remote publishing, and merging back into main.
  */
